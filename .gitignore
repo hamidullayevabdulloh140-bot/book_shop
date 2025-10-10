@@ -1,0 +1,41 @@
+# Python cache va kompilyatsiya qilingan fayllar
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual muhitlar
+venv/
+env/
+.venv/
+.env/
+
+# IDE fayllari
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS (tizim) fayllari
+.DS_Store
+Thumbs.db
+
+# Log fayllar
+*.log
+
+# SQLite ma'lumotlar bazasi
+*.db
+*.sqlite3
+
+# Telegram token yoki maxfiy ma'lumotlar
+config.py
+.env
+
+# Aiogram FSM ma'lumotlari (agar fayl sifatida saqlansa)
+*.json
+*.session
+
+# PyInstaller / build fayllari
+build/
+dist/
+*.spec
