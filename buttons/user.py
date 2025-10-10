@@ -5,7 +5,14 @@ from aiogram.types import (
 
 register_kb = ReplyKeyboardMarkup(
     keyboard = [
-        [KeyboardButton(text="Ro'yxatdan o'tish")]
+        [KeyboardButton(text="💾 Ro'yxatdan o'tish")]
+    ],
+    resize_keyboard=True
+)
+
+phone_kb = ReplyKeyboardMarkup(
+    keyboard = [
+        [KeyboardButton(text="📞 Telefon raqam ulashish", request_contact=True)]
     ],
     resize_keyboard=True
 )
