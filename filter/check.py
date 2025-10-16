@@ -2,9 +2,7 @@ import re
 
 def is_valid_name(name: str) -> bool:
 
-    name = name.strip()
-
-    pattern = r"^[A-Za-zА-Яа-яЁё‘ʼ]{2,}$"
+    pattern = r"^[A-Z][a-z]+ [A-Z][a-z]+$"
     return bool(re.match(pattern, name))
 
 def is_valid_phone(phone: str) -> bool:

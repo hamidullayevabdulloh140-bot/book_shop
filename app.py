@@ -1,11 +1,12 @@
 from aiogram import Bot, Dispatcher
-from database import env
+from environs import Env
 
 import logging
 import asyncio
 from handler import user_router,admin_router
 dp = Dispatcher()
-
+env = Env()
+env.read_env()
 async def main():
 
     bot = Bot(env.str("TOKEN"))
